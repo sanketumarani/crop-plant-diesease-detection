@@ -41,4 +41,4 @@ backups/
 # Generated Grad-CAM output
 gradcam_result.jpg
 *.bak
-*.code-workspace
+*.code-workspacebackend/plant_disease_model.keras
